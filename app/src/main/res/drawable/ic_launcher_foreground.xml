@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108"
+    android:tint="#FFFFFF">
+    <!-- Simple fork+knife icon for nutrition app -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,38c-1.1,0 -2,0.9 -2,2v10c0,1.1 0.9,2 2,2s2,-0.9 2,-2V40C44,38.9 43.1,38 42,38zM54,38c-1.1,0 -2,0.9 -2,2v10c0,1.1 0.9,2 2,2s2,-0.9 2,-2V40C56,38.9 55.1,38 54,38zM48,24c-1.1,0 -2,0.9 -2,2v4h4v-4C50,24.9 49.1,24 48,24zM42,46v10c0,2.2 1.8,4 4,4s4,-1.8 4,-4V46H42zM54,46v10c0,2.2 -1.8,4 -4,4s-4,-1.8 -4,-4V46H54zM48,46c-4.4,0 -8,3.6 -8,8v6h16v-6C56,49.6 52.4,46 48,46z" />
+</vector>

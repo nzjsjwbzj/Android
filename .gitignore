@@ -1,0 +1,39 @@
+# Android / Gradle
+.gradle/
+build/
+*/build/
+!gradle/wrapper/gradle-wrapper.jar
+local.properties
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Firebase / Secrets
+google-services.json
+**/google-services.json
+
+# APK / App bundle
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# Logs
+*.log
+
+# Generated
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Temp
+*.tmp
+*.swp
+*~
